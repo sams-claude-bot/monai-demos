@@ -1,0 +1,27 @@
+# Data and models (too large for git)
+demo_data/
+models/
+hparam_framework/
+
+# Training outputs
+monai_2d_demo/
+monai_3d_demo/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
